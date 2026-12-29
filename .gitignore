@@ -12,3 +12,6 @@ coverage/
 .wrangler
 .dev.vars*
 !.dev.vars.example
+
+# local context tooling
+.github/context-mode/
